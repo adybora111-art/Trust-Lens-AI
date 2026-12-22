@@ -139,6 +139,26 @@ npm run build
 ```
 
 ---
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/adybora111-art/AI-Powered-Gesture-Control-Platform.git
+cd AI-Powered-Gesture-Control-Platform
+```
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+python main.py
+```
 
 ## Deployment
 
