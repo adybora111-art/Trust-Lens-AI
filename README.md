@@ -187,6 +187,3 @@ GitHub: https://github.com/adybora111-art
 
 ---
 
-## Live Demo
-
-🚀 https://trust-lens-ai.onrender.com
